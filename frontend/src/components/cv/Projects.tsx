@@ -23,6 +23,16 @@ const projects = [
     status: "beta",
     link:"https://finconnect.mintlify.app"
   },
+  {
+    name: "Pentecostal church of Tanzania (POCT) ",
+    description:
+      "a lightweight, provider-agnostic integration wrapper that simplifies payment processing across multiple East African fintech platforms.",
+    tech: ["TypeScript"],
+    stars: "1",
+    forks: "0",
+    status: "production",
+    link:"https://poctanzania.com"
+  },
   // {
   //   name: "ledger-cli",
   //   description:

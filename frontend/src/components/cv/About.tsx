@@ -62,7 +62,7 @@ export function About() {
                 {[
                   ["3+", "years_shipped"],
                   ["2000+", "lines_of_code"],
-                  ["2", "projects_done"],
+                  ["3", "projects_done"],
                   ["11", "github_stars"],
                 ].map(([n, l]) => (
                   <div key={l} className="bg-surface p-5">
